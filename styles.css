@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+body {
+    @apply bg-[#D6E2F0]
+}
+
+.main-card {
+    @apply grid place-items-center h-screen
+}
+
+.qr-card {
+    /*font-family: "Outfit", serif;*/
+        @apply rounded-4xl bg-white border-4 border-gray-50 w-100 h-160 grid font-[Outfit]
+}
+
+.main-header {
+    @apply font-[700] text-2xl px-10 my-5 text-center text-[#1F3251]
+}
+
+.card-paragraph {
+    @apply px-10 my-4 text-center text-[15px] font-[400] text-[#68798D]
+}
